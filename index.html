@@ -1,10 +1,150 @@
+
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>Aviral Portfolio</title>
+    <meta charset="UTF-8">
+    <title>Home | Aviral Shukla</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
-    <h1>Hello, Aviral 👋</h1>
-    <p>My portfolio is live.</p>
+<header class="header">
+  <div class="logo">Aviral<span>.</span></div>
+
+  <nav class="nav desktop-nav">
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#experience">Experience</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <!-- Mobile Menu Button -->
+  <div class="menu-btn" id="menuBtn">
+    <svg width="26" height="26" viewBox="0 0 24 24" fill="none">
+      <path d="M3 6h18M3 12h18M3 18h18"
+            stroke="white" stroke-width="2"
+            stroke-linecap="round"/>
+    </svg>
+  </div>
+</header>
+<div class="mobile-nav" id="mobileNav">
+  <a href="#home">Home</a>
+  <a href="#about">About</a>
+  <a href="#skills">Skills</a>
+  <a href="#experience">Experience</a>
+  <a href="#contact">Contact</a>
+</div>
+
+<div class="overlay" id="overlay"></div>
+
+<main>
+    
+<section class="hero" id="home">
+    <div class="hero-content">
+        <h1>Aviral <span>Shukla</span></h1>
+        <h2>PHP / Laravel Developer</h2>
+        <p>
+            PHP & Laravel developer with hands-on experience in RESTful APIs,
+            cron automation, payment gateway integration and scalable backend systems.
+        </p>
+        <a href="#contact" class="btn">Hire Me</a>
+    </div>
+
+    <div class="hero-image">
+        <img src="assets/img//Aviral (3).jpg" alt="Aviral Photo">
+    </div>
+</section><section id="about" class="section about">
+    <h3 class="about-title">Professional Summary</h3>
+
+    <p class="about-text">
+        I am a PHP / Laravel Developer focused on building clean, secure and scalable
+        backend systems. I have hands-on experience working with RESTful APIs,
+        authentication systems, cron-based automation and database-driven applications.
+    </p>
+
+    <p class="about-text">
+        I have worked on live production projects where performance, security and
+        reliability are critical. My work includes API development, payment gateway
+        integration, OTP and email services, and server-side logic for real-world
+        business requirements.
+    </p>
+
+    <p class="about-text">
+        I follow structured coding practices, write maintainable code and enjoy
+        solving backend challenges that require logical thinking and system-level
+        understanding.
+    </p>
+</section>
+<section id="skills" class="section">
+    <h3>Technical Skills</h3>
+    <div class="grid">
+        <span>PHP (Core & Laravel)</span>
+        <span>REST APIs</span>
+        <span>Cron Jobs</span>
+        <span>HTML5 / CSS3</span>
+        <span>JavaScript / jQuery</span>
+        <span>Bootstrap / Vue.js</span>
+        <span>MySQL</span>
+        <span>Postman</span>
+        <span>Git / GitHub</span>
+        <span>Payment Gateway</span>
+        <span>OTP & Email APIs</span>
+        <span>Live Server Deployment</span>
+    </div>
+</section><section id="experience" class="section">
+    <h3>Professional Experience</h3>
+
+    <div class="card">
+        <h4>PHP / Laravel Developer</h4>
+        <small>Digital Brain Media Pvt. Ltd. | Oct 2025 – Present</small>
+        <ul>
+            <li>Working on live, production-level web applications including OOHAPP and GIFTARA</li>
+            <li>Developing RESTful APIs, authentication systems and core business logic using Laravel</li>
+            <li>Implementing cron jobs for automation, scheduled tasks and background processes</li>
+            <li>Handling email notifications, PDF generation and server-side integrations</li>
+            <li>Optimizing database queries and managing deployment on live servers</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h4>PHP / Laravel Developer</h4>
+        <small>Meta Future Services Pvt. Ltd. | May 2025 – Sep 2025</small>
+        <ul>
+            <li>Built backend systems for investment-based platforms and admin dashboards</li>
+            <li>Designed cron-based profit calculation and transaction tracking modules</li>
+            <li>Integrated payment gateways, OTP services and email APIs</li>
+            <li>Worked closely with frontend and business teams to deliver stable features</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h4>PHP / Laravel Intern</h4>
+        <small>SoftPro India Pvt. Ltd. | Aug 2024 – Apr 2025</small>
+        <ul>
+            <li>Worked on University Management System (NOU-style platform)</li>
+            <li>Contributed to multiple projects including Matrimonial, E-commerce and LMS systems</li>
+            <li>Gained hands-on experience with CRUD operations, APIs and database design</li>
+            <li>Learned production coding standards, debugging and real client requirements</li>
+        </ul>
+    </div>
+</section>
+<section id="contact" class="section contact">
+    <h3>Contact</h3>
+    <p>📍 Khamariya Pandit, Lakhimpur Kheri, U.P.</p>
+    <p>📞 <a href="tel:+916388830749">+91 6388830749</a></p>
+    <p>✉ <a href="mailto:aviralpandit90@gmail.com">aviralpandit90@gmail.com</a></p>
+</section>
+</main>
+<footer class="footer">
+    <p>© 2026 Aviral Shukla. All Rights Reserved.</p>
+</footer>
+<div class="cursor"></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="assets/js/main.js"></script>
 </body>
 </html>
